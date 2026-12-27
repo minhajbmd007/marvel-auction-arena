@@ -1,0 +1,24 @@
+{
+  "name": "marvel-auction-arena",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Real-time multiplayer Marvel-themed auction and squad battle game",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev": "concurrently --kill-others-on-fail --names SERVER,CLIENT --prefix-colors cyan,magenta \"npm run dev --workspace=server\" \"npm run dev --workspace=client\"",
+    "dev:server": "npm run dev --workspace=server",
+    "dev:client": "npm run dev --workspace=client",
+    "build": "npm run build --workspace=client",
+    "start": "npm run start --workspace=server",
+    "preview": "npm run build && npm start"
+  },
+  "engines": {
+    "node": "22.x"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

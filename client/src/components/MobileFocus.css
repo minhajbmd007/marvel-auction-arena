@@ -1,0 +1,71 @@
+/* Mobile focus mode. Desktop and lobby retain their existing layouts. */
+.mobile-focus-toolbar { display:none; }
+@media (max-width:767px), (max-height:500px) and (max-width:1023px) {
+  .app-shell:has(.compact-auction) .app-header .header-inner,
+  .app-shell:has(.vd-battle) .app-header .header-inner { min-height:32px; padding:3px 8px; gap:5px; }
+  .app-shell:has(.compact-auction) .brand,
+  .app-shell:has(.vd-battle) .brand { gap:5px; }
+  .app-shell:has(.compact-auction) .brand-marvel,
+  .app-shell:has(.vd-battle) .brand-marvel { font-size:14px; padding:2px 4px; }
+  .app-shell:has(.compact-auction) .brand-name,
+  .app-shell:has(.vd-battle) .brand-name { font-size:12px; white-space:nowrap; letter-spacing:0; }
+  .app-shell:has(.compact-auction) .header-inner .small-tag,
+  .app-shell:has(.vd-battle) .header-inner .small-tag { display:none; }
+  .app-shell:has(.compact-auction) .connection-pill,
+  .app-shell:has(.vd-battle) .connection-pill { padding:2px 5px; font-size:10px; }
+  .app-shell:has(.compact-auction) section[aria-label="Connection monitor"],
+  .app-shell:has(.vd-battle) section[aria-label="Connection monitor"] { padding:2px 6px 0; }
+  .app-shell:has(.compact-auction) .compact-connection-monitor,
+  .app-shell:has(.vd-battle) .compact-connection-monitor { padding:2px 6px !important; border-radius:5px; }
+  .app-shell:has(.compact-auction) .compact-connection-summary,
+  .app-shell:has(.vd-battle) .compact-connection-summary { min-height:22px; font-size:10px; gap:4px; flex-wrap:nowrap; overflow:hidden; }
+  .compact-connection-summary > span { min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .compact-connection-summary > strong { flex:none; }
+  .app-shell .compact-auction { padding:4px 6px max(5px,env(safe-area-inset-bottom)); gap:4px; }
+  .compact-auction .page-heading,.compact-auction .compact-metrics,.compact-auction .compact-progress,.compact-auction .compact-live-bids { display:none; }
+  .mobile-focus-toolbar { display:flex; align-items:center; gap:7px; flex:none; min-height:29px; font-size:11px; white-space:nowrap; }
+  .mf-budget { color:#4ade80; font-size:16px; }
+  .mf-budget small { font-size:10px; color:#94a3b8; }
+  .mf-leave { margin-left:auto; display:flex; align-items:center; gap:3px; padding:5px; font-size:11px; }
+  .mf-leave:disabled { opacity:.4; }
+  .compact-auction .vd-mobile-squads summary { padding:3px 7px; font-size:11px; }
+  .compact-auction .auction-layout { gap:0; }
+  .compact-auction .auction-main { padding:5px; gap:4px; }
+  .compact-auction .auction-main > .section-heading { display:none; }
+  .compact-auction .compact-feature-card { overflow:auto; min-height:0; }
+  .compact-auction .compact-feature-card > .character-card { min-height:100%; grid-template-columns:minmax(0,1fr) minmax(0,1.1fr); grid-template-rows:24px minmax(0,1fr); }
+  .compact-auction .compact-feature-card .character-card-heading { min-height:24px; padding:2px 6px; font-size:9px; }
+  .compact-auction .compact-feature-card .character-art { min-height:0; height:100%; }
+  .compact-auction .compact-feature-card .portrait-stage-image { object-fit:contain; object-position:center; transform:none; }
+  .compact-auction .compact-feature-card .character-card-body { min-width:0; padding:5px; display:flex; flex-direction:column; justify-content:center; }
+  .compact-auction .compact-feature-card .character-name { font-size:clamp(13px,4vw,18px); line-height:1.1; }
+  .compact-auction .compact-feature-card .character-alias { display:none; }
+  .compact-auction .compact-feature-card .power-banner { margin-top:4px; padding:3px 5px; }
+  .compact-auction .compact-feature-card .power-banner .text-3xl { font-size:20px; }
+  .compact-auction .compact-feature-card .power-banner span { font-size:8px; }
+  .compact-auction .compact-feature-card .power-banner svg { display:none; }
+  .compact-auction .compact-feature-card .character-stats { margin-top:4px; gap:2px; }
+  .compact-auction .compact-feature-card .stat-row { grid-template-columns:21px minmax(0,1fr) 20px; gap:3px; }
+  .compact-auction .compact-feature-card .stat-row > svg { display:none; }
+  .compact-auction .compact-feature-card .stat-value { font-size:10px; line-height:13px; }
+  .compact-auction .compact-feature-card .character-card-body > .mt-3 { display:none; }
+  .compact-auction .compact-feature-card .art-team-label { font-size:7px; letter-spacing:0; bottom:5px; right:5px; }
+  .compact-auction .compact-feature-card .affinity-badge { width:25px; height:25px; bottom:4px; left:4px; }
+  .compact-auction .compact-feature-card .affinity-badge svg { width:18px; height:18px; }
+  .compact-auction .compact-bid-readouts { gap:4px; }
+  .compact-auction .auction-timer,.compact-auction .current-bid-panel { padding:5px; }
+  .compact-auction .auction-timer > div:first-child { gap:3px; }
+  .compact-auction .auction-timer .tracking-wider { font-size:9px; line-height:1.1; }
+  .compact-auction .timer-digits { font-size:26px; }
+  .compact-auction .compact-bid-price { font-size:22px; }
+  .compact-auction .compact-bid-actions { margin-top:4px; gap:4px; }
+  .compact-auction .compact-bid-actions .btn { min-height:44px; padding:4px 8px; font-size:12px; }
+  .compact-auction .compact-action-hint { font-size:10px; margin-top:2px; }
+  .app-shell:has(.compact-auction) section[aria-label="Connection monitor"] [role="status"] { bottom:auto; top:34px; padding:6px 8px; font-size:11px; }
+  .app-shell:has(.compact-auction) .connection-warning,.app-shell:has(.vd-battle) .connection-warning { padding:3px; font-size:10px; }
+}
+@media (max-height:500px) and (max-width:1023px) {
+  .compact-auction .auction-main:has(.compact-bid-controls) { display:grid; grid-template-columns:minmax(0,1.5fr) minmax(0,1fr); grid-template-rows:minmax(0,1fr); align-items:center; }
+  .compact-auction .compact-feature-card { height:100%; }
+  .compact-auction .compact-bid-readouts { grid-template-columns:1fr; }
+}

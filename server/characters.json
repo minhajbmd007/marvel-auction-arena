@@ -1,0 +1,362 @@
+[
+  {
+    "id": "hawkeye",
+    "name": "Hawkeye",
+    "alias": "Clint Barton",
+    "rarity": "Common",
+    "affinity": "Street",
+    "team": "Avengers",
+    "stats": {"Strength": 35, "Intelligence": 68, "Speed": 65, "Durability": 35, "Energy": 30, "Fighting": 96}
+  },
+  {
+    "id": "black-widow",
+    "name": "Black Widow",
+    "alias": "Natasha Romanoff",
+    "rarity": "Common",
+    "affinity": "Street",
+    "team": "Avengers",
+    "stats": {"Strength": 40, "Intelligence": 80, "Speed": 70, "Durability": 40, "Energy": 30, "Fighting": 95}
+  },
+  {
+    "id": "falcon",
+    "name": "Falcon",
+    "alias": "Sam Wilson",
+    "rarity": "Common",
+    "affinity": "Tech",
+    "team": "Avengers",
+    "stats": {"Strength": 40, "Intelligence": 70, "Speed": 85, "Durability": 45, "Energy": 45, "Fighting": 75}
+  },
+  {
+    "id": "daredevil",
+    "name": "Daredevil",
+    "alias": "Matt Murdock",
+    "rarity": "Common",
+    "affinity": "Street",
+    "team": "Defenders",
+    "stats": {"Strength": 40, "Intelligence": 72, "Speed": 75, "Durability": 45, "Energy": 25, "Fighting": 98}
+  },
+  {
+    "id": "punisher",
+    "name": "Punisher",
+    "alias": "Frank Castle",
+    "rarity": "Common",
+    "affinity": "Street",
+    "team": "Defenders",
+    "stats": {"Strength": 45, "Intelligence": 65, "Speed": 55, "Durability": 50, "Energy": 50, "Fighting": 90}
+  },
+  {
+    "id": "rocket",
+    "name": "Rocket Raccoon",
+    "alias": "Rocket",
+    "rarity": "Common",
+    "affinity": "Tech",
+    "team": "Guardians",
+    "stats": {"Strength": 30, "Intelligence": 92, "Speed": 65, "Durability": 40, "Energy": 75, "Fighting": 65}
+  },
+  {
+    "id": "mantis",
+    "name": "Mantis",
+    "alias": "Celestial Empath",
+    "rarity": "Common",
+    "affinity": "Cosmic",
+    "team": "Guardians",
+    "stats": {"Strength": 35, "Intelligence": 65, "Speed": 60, "Durability": 40, "Energy": 85, "Fighting": 55}
+  },
+  {
+    "id": "mystique",
+    "name": "Mystique",
+    "alias": "Raven Darkholme",
+    "rarity": "Common",
+    "affinity": "Mutant",
+    "team": "Villains",
+    "stats": {"Strength": 45, "Intelligence": 75, "Speed": 70, "Durability": 55, "Energy": 40, "Fighting": 85}
+  },
+  {
+    "id": "shocker",
+    "name": "Shocker",
+    "alias": "Herman Schultz",
+    "rarity": "Common",
+    "affinity": "Tech",
+    "team": "Villains",
+    "stats": {"Strength": 45, "Intelligence": 65, "Speed": 45, "Durability": 60, "Energy": 80, "Fighting": 50}
+  },
+  {
+    "id": "elektra",
+    "name": "Elektra",
+    "alias": "Elektra Natchios",
+    "rarity": "Common",
+    "affinity": "Mystic",
+    "team": "Defenders",
+    "stats": {"Strength": 45, "Intelligence": 65, "Speed": 80, "Durability": 45, "Energy": 40, "Fighting": 95}
+  },
+  {
+    "id": "spider-man",
+    "name": "Spider-Man",
+    "alias": "Peter Parker",
+    "rarity": "Rare",
+    "affinity": "Street",
+    "team": "Avengers",
+    "stats": {"Strength": 75, "Intelligence": 90, "Speed": 90, "Durability": 65, "Energy": 40, "Fighting": 85}
+  },
+  {
+    "id": "captain-america",
+    "name": "Captain America",
+    "alias": "Steve Rogers",
+    "rarity": "Rare",
+    "affinity": "Street",
+    "team": "Avengers",
+    "stats": {"Strength": 70, "Intelligence": 80, "Speed": 75, "Durability": 70, "Energy": 40, "Fighting": 100}
+  },
+  {
+    "id": "black-panther",
+    "name": "Black Panther",
+    "alias": "T'Challa",
+    "rarity": "Rare",
+    "affinity": "Tech",
+    "team": "Avengers",
+    "stats": {"Strength": 65, "Intelligence": 95, "Speed": 80, "Durability": 80, "Energy": 55, "Fighting": 95}
+  },
+  {
+    "id": "winter-soldier",
+    "name": "Winter Soldier",
+    "alias": "Bucky Barnes",
+    "rarity": "Rare",
+    "affinity": "Tech",
+    "team": "Avengers",
+    "stats": {"Strength": 75, "Intelligence": 70, "Speed": 70, "Durability": 70, "Energy": 55, "Fighting": 95}
+  },
+  {
+    "id": "ant-man",
+    "name": "Ant-Man",
+    "alias": "Scott Lang",
+    "rarity": "Rare",
+    "affinity": "Tech",
+    "team": "Avengers",
+    "stats": {"Strength": 85, "Intelligence": 80, "Speed": 65, "Durability": 70, "Energy": 65, "Fighting": 65}
+  },
+  {
+    "id": "wolverine",
+    "name": "Wolverine",
+    "alias": "Logan",
+    "rarity": "Rare",
+    "affinity": "Mutant",
+    "team": "X-Men",
+    "stats": {"Strength": 75, "Intelligence": 65, "Speed": 75, "Durability": 98, "Energy": 35, "Fighting": 100}
+  },
+  {
+    "id": "cyclops",
+    "name": "Cyclops",
+    "alias": "Scott Summers",
+    "rarity": "Rare",
+    "affinity": "Mutant",
+    "team": "X-Men",
+    "stats": {"Strength": 50, "Intelligence": 80, "Speed": 65, "Durability": 60, "Energy": 95, "Fighting": 85}
+  },
+  {
+    "id": "beast",
+    "name": "Beast",
+    "alias": "Hank McCoy",
+    "rarity": "Rare",
+    "affinity": "Mutant",
+    "team": "X-Men",
+    "stats": {"Strength": 80, "Intelligence": 98, "Speed": 80, "Durability": 70, "Energy": 30, "Fighting": 80}
+  },
+  {
+    "id": "star-lord",
+    "name": "Star-Lord",
+    "alias": "Peter Quill",
+    "rarity": "Rare",
+    "affinity": "Cosmic",
+    "team": "Guardians",
+    "stats": {"Strength": 55, "Intelligence": 75, "Speed": 80, "Durability": 65, "Energy": 80, "Fighting": 80}
+  },
+  {
+    "id": "gamora",
+    "name": "Gamora",
+    "alias": "Deadliest Woman in the Galaxy",
+    "rarity": "Rare",
+    "affinity": "Cosmic",
+    "team": "Guardians",
+    "stats": {"Strength": 75, "Intelligence": 70, "Speed": 85, "Durability": 75, "Energy": 45, "Fighting": 98}
+  },
+  {
+    "id": "luke-cage",
+    "name": "Luke Cage",
+    "alias": "Power Man",
+    "rarity": "Rare",
+    "affinity": "Street",
+    "team": "Defenders",
+    "stats": {"Strength": 90, "Intelligence": 60, "Speed": 55, "Durability": 98, "Energy": 30, "Fighting": 80}
+  },
+  {
+    "id": "iron-fist",
+    "name": "Iron Fist",
+    "alias": "Danny Rand",
+    "rarity": "Rare",
+    "affinity": "Mystic",
+    "team": "Defenders",
+    "stats": {"Strength": 75, "Intelligence": 65, "Speed": 80, "Durability": 65, "Energy": 90, "Fighting": 100}
+  },
+  {
+    "id": "iron-man",
+    "name": "Iron Man",
+    "alias": "Tony Stark",
+    "rarity": "Epic",
+    "affinity": "Tech",
+    "team": "Avengers",
+    "stats": {"Strength": 85, "Intelligence": 100, "Speed": 90, "Durability": 90, "Energy": 95, "Fighting": 75}
+  },
+  {
+    "id": "hulk",
+    "name": "Hulk",
+    "alias": "Bruce Banner",
+    "rarity": "Epic",
+    "affinity": "Street",
+    "team": "Avengers",
+    "stats": {"Strength": 100, "Intelligence": 85, "Speed": 75, "Durability": 100, "Energy": 65, "Fighting": 90}
+  },
+  {
+    "id": "doctor-strange",
+    "name": "Doctor Strange",
+    "alias": "Stephen Strange",
+    "rarity": "Epic",
+    "affinity": "Mystic",
+    "team": "Defenders",
+    "stats": {"Strength": 55, "Intelligence": 98, "Speed": 85, "Durability": 85, "Energy": 100, "Fighting": 80}
+  },
+  {
+    "id": "vision",
+    "name": "Vision",
+    "alias": "The Synthezoid",
+    "rarity": "Epic",
+    "affinity": "Tech",
+    "team": "Avengers",
+    "stats": {"Strength": 90, "Intelligence": 98, "Speed": 85, "Durability": 95, "Energy": 95, "Fighting": 75}
+  },
+  {
+    "id": "storm",
+    "name": "Storm",
+    "alias": "Ororo Munroe",
+    "rarity": "Epic",
+    "affinity": "Mutant",
+    "team": "X-Men",
+    "stats": {"Strength": 55, "Intelligence": 85, "Speed": 90, "Durability": 75, "Energy": 100, "Fighting": 85}
+  },
+  {
+    "id": "rogue",
+    "name": "Rogue",
+    "alias": "Anna Marie",
+    "rarity": "Epic",
+    "affinity": "Mutant",
+    "team": "X-Men",
+    "stats": {"Strength": 95, "Intelligence": 75, "Speed": 90, "Durability": 95, "Energy": 85, "Fighting": 85}
+  },
+  {
+    "id": "groot",
+    "name": "Groot",
+    "alias": "Flora Colossus",
+    "rarity": "Epic",
+    "affinity": "Cosmic",
+    "team": "Guardians",
+    "stats": {"Strength": 95, "Intelligence": 65, "Speed": 60, "Durability": 100, "Energy": 85, "Fighting": 85}
+  },
+  {
+    "id": "drax",
+    "name": "Drax",
+    "alias": "The Destroyer",
+    "rarity": "Epic",
+    "affinity": "Cosmic",
+    "team": "Guardians",
+    "stats": {"Strength": 95, "Intelligence": 55, "Speed": 75, "Durability": 95, "Energy": 65, "Fighting": 95}
+  },
+  {
+    "id": "loki",
+    "name": "Loki",
+    "alias": "God of Mischief",
+    "rarity": "Epic",
+    "affinity": "Mystic",
+    "team": "Villains",
+    "stats": {"Strength": 75, "Intelligence": 98, "Speed": 80, "Durability": 85, "Energy": 95, "Fighting": 85}
+  },
+  {
+    "id": "ultron",
+    "name": "Ultron",
+    "alias": "Artificial Intelligence",
+    "rarity": "Epic",
+    "affinity": "Tech",
+    "team": "Villains",
+    "stats": {"Strength": 90, "Intelligence": 100, "Speed": 80, "Durability": 95, "Energy": 90, "Fighting": 80}
+  },
+  {
+    "id": "venom",
+    "name": "Venom",
+    "alias": "Eddie Brock",
+    "rarity": "Epic",
+    "affinity": "Street",
+    "team": "Villains",
+    "stats": {"Strength": 95, "Intelligence": 70, "Speed": 85, "Durability": 95, "Energy": 65, "Fighting": 90}
+  },
+  {
+    "id": "ghost-rider",
+    "name": "Ghost Rider",
+    "alias": "Johnny Blaze",
+    "rarity": "Epic",
+    "affinity": "Mystic",
+    "team": "Defenders",
+    "stats": {"Strength": 90, "Intelligence": 75, "Speed": 90, "Durability": 98, "Energy": 98, "Fighting": 85}
+  },
+  {
+    "id": "thor",
+    "name": "Thor",
+    "alias": "God of Thunder",
+    "rarity": "Omega",
+    "affinity": "Cosmic",
+    "team": "Avengers",
+    "stats": {"Strength": 100, "Intelligence": 85, "Speed": 95, "Durability": 100, "Energy": 100, "Fighting": 98}
+  },
+  {
+    "id": "scarlet-witch",
+    "name": "Scarlet Witch",
+    "alias": "Wanda Maximoff",
+    "rarity": "Omega",
+    "affinity": "Mystic",
+    "team": "Avengers",
+    "stats": {"Strength": 80, "Intelligence": 95, "Speed": 95, "Durability": 95, "Energy": 100, "Fighting": 90}
+  },
+  {
+    "id": "jean-grey",
+    "name": "Jean Grey",
+    "alias": "Phoenix",
+    "rarity": "Omega",
+    "affinity": "Mutant",
+    "team": "X-Men",
+    "stats": {"Strength": 85, "Intelligence": 98, "Speed": 98, "Durability": 95, "Energy": 100, "Fighting": 85}
+  },
+  {
+    "id": "magneto",
+    "name": "Magneto",
+    "alias": "Erik Lehnsherr",
+    "rarity": "Omega",
+    "affinity": "Mutant",
+    "team": "Villains",
+    "stats": {"Strength": 85, "Intelligence": 98, "Speed": 90, "Durability": 95, "Energy": 100, "Fighting": 90}
+  },
+  {
+    "id": "thanos",
+    "name": "Thanos",
+    "alias": "The Mad Titan",
+    "rarity": "Omega",
+    "affinity": "Cosmic",
+    "team": "Villains",
+    "stats": {"Strength": 100, "Intelligence": 98, "Speed": 90, "Durability": 100, "Energy": 100, "Fighting": 98}
+  },
+  {
+    "id": "silver-surfer",
+    "name": "Silver Surfer",
+    "alias": "Norrin Radd",
+    "rarity": "Omega",
+    "affinity": "Cosmic",
+    "team": "Guardians",
+    "stats": {"Strength": 98, "Intelligence": 95, "Speed": 100, "Durability": 98, "Energy": 100, "Fighting": 85}
+  }
+]

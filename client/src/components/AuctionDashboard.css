@@ -1,0 +1,94 @@
+/* Phase 3.6: auction-only compact layout; no changes to game rules. */
+.compact-connection-monitor { padding: 8px 12px !important; }
+.compact-connection-summary { display:flex; align-items:center; flex-wrap:wrap; gap:8px; cursor:pointer; list-style:none; font-size:12px; min-height:22px; }
+.compact-connection-summary::-webkit-details-marker, .compact-auction summary::-webkit-details-marker { display:none; }
+.compact-connection-body { padding-top:12px; }
+.app-shell:has(.compact-auction) .header-inner { min-height:52px; padding-top:8px; padding-bottom:8px; }
+.app-shell:has(.compact-auction) section[aria-label="Connection monitor"] { padding-top:6px; }
+.app-shell:has(.compact-auction) .app-footer { display:none; }
+.compact-auction { padding-top:10px; padding-bottom:18px; }
+.compact-auction .page-heading { margin-bottom:10px; gap:8px; flex-direction:row; align-items:center; }
+.compact-auction .page-heading .eyebrow { margin-bottom:2px; }
+.compact-auction .page-heading .display-title { font-size:clamp(24px,2.5vw,36px); }
+.compact-auction .page-heading p { display:none; }
+.compact-auction .compact-metrics { margin-bottom:7px; gap:8px; }
+.compact-auction .dashboard-metric { padding:7px 10px; gap:8px; }
+.compact-auction .dashboard-metric strong { font-size:20px; line-height:1.2; }
+.compact-auction .compact-progress { margin-bottom:10px; height:5px; }
+.compact-auction .auction-layout { grid-template-columns:minmax(190px,1fr) minmax(430px,2.4fr) minmax(190px,1fr); gap:10px; }
+.compact-auction .auction-main { padding:12px; }
+.compact-auction .compact-feature-card { margin:9px 0; }
+.compact-auction .compact-feature-card > .character-card { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.08fr); grid-template-rows:auto 1fr; }
+.compact-auction .compact-feature-card .character-card-heading { grid-column:1/-1; min-height:30px; padding:5px 9px; }
+.compact-auction .compact-feature-card .character-art { height:auto; min-height:205px; border-top:0; border-bottom:0; }
+.compact-auction .compact-feature-card .character-card-body { padding:9px; }
+.compact-auction .compact-feature-card .character-name { font-size:clamp(16px,1.6vw,23px); }
+.compact-auction .compact-feature-card .character-alias { min-height:0; margin-top:2px; }
+.compact-auction .compact-feature-card .power-banner { margin-top:6px; padding:5px 8px; }
+.compact-auction .compact-feature-card .power-banner .text-3xl { font-size:24px; }
+.compact-auction .compact-feature-card .character-stats { margin-top:7px; gap:3px; }
+.compact-auction .compact-feature-card .character-card-body > .mt-3 { margin-top:6px; }
+.compact-auction .compact-feature-card .art-ring { display:none; }
+.compact-auction .compact-feature-card .portrait-stage-image { object-position:center top; }
+.compact-auction .compact-bid-readouts { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:8px; }
+.compact-auction .auction-timer { padding:8px; }
+.compact-auction .auction-timer .tracking-wider { font-size:10px; letter-spacing:0; }
+.compact-auction .auction-timer .tracking-wider svg { width:14px; flex-shrink:0; }
+.compact-auction .timer-digits { font-size:30px; white-space:nowrap; }
+.compact-auction .timer-track { margin-top:6px; height:4px; }
+.compact-auction .auction-timer > p { display:none; }
+.compact-auction .current-bid-panel { margin:0; padding:8px; gap:8px; min-width:0; }
+.compact-bid-caption { font-size:10px; color:#94a3b8; }
+.compact-bid-price { font-size:25px; line-height:1.2; color:#facc15; font-weight:900; }
+.compact-auction .current-bid-panel .font-bold { font-size:12px; }
+.compact-bid-actions { display:flex; gap:8px; margin-top:8px; }
+.compact-bid-actions > button:first-child { flex:1; min-width:0; }
+.compact-bid-actions .btn { min-height:44px; padding:7px 12px; font-size:13px; }
+.compact-action-hint { font-size:11px; margin-top:5px; }
+.compact-live-bids { border-top:1px solid #ffffff12; margin-top:10px; padding-top:8px; }
+.compact-auction summary { cursor:pointer; list-style:none; }
+.compact-history { margin-top:10px; padding:9px 12px; }
+.compact-auction .auction-result { min-height:320px; }
+.compact-auction .compact-squad-column > .eyebrow { margin-bottom:6px; }
+.compact-auction .squad-panel { padding:9px; }
+.compact-auction .squad-panel .my-4 { margin-top:8px; margin-bottom:8px; }
+.compact-auction .squad-panel .mb-4 { margin-bottom:8px; }
+.compact-auction .squad-panel .mini-metric { padding:5px 7px; }
+.compact-auction .squad-panel .mini-metric strong { font-size:17px; }
+.compact-auction .squad-panel .empty-card { min-height:32px; padding:5px; }
+.compact-auction .squad-panel .empty-card svg { width:16px; height:16px; }
+.compact-auction .squad-panel .compact-card { padding:5px; gap:6px; }
+.compact-auction .squad-panel .compact-thumbnail { width:38px; height:38px; }
+@media (min-width:1024px) {
+ .compact-auction .compact-squad-column { max-height:calc(100dvh - 205px); min-height:150px; overflow:auto; scrollbar-gutter:stable; }
+ .compact-auction .auction-main { grid-column:auto; }
+ .compact-auction .compact-bid-controls { position:sticky; bottom:0; z-index:5; background:#111827; padding:4px 0; }
+}
+@media (max-width:1023px) {
+ .compact-auction .auction-layout { grid-template-columns:1fr 1fr; }
+ .compact-auction .auction-main { grid-column:1/-1; }
+ .compact-auction:has(.compact-bid-controls) { padding-bottom:155px; }
+ .compact-auction .compact-bid-controls { position:fixed; bottom:0; left:0; right:0; z-index:45; background:#111827; padding:8px 12px calc(8px + env(safe-area-inset-bottom,0px)); border-top:1px solid #334155; box-shadow:0 -8px 24px #0008; }
+ .app-shell:has(.compact-auction) section[aria-label="Connection monitor"] [role="status"] { bottom:155px; }
+ .compact-auction .compact-feature-card .character-art { min-height:190px; }
+}
+@media (max-width:640px) {
+ .compact-auction .auction-layout { grid-template-columns:minmax(0,1fr); }
+ .compact-auction .compact-metrics { grid-template-columns:repeat(4,minmax(0,1fr)); gap:4px; }
+ .compact-auction .dashboard-metric { padding:5px; }
+ .compact-auction .dashboard-metric > svg { display:none; }
+ .compact-auction .dashboard-metric span { font-size:9px; }
+ .compact-auction .dashboard-metric strong { font-size:16px; }
+ .compact-auction .page-heading .btn { padding:6px 9px; min-height:32px; font-size:11px; }
+ .compact-auction .auction-main { padding:8px; }
+ .compact-auction .compact-feature-card .character-card-body { padding:6px; }
+ .compact-auction .compact-feature-card .character-art { min-height:185px; }
+ .compact-auction .compact-feature-card .stat-row { grid-template-columns:22px minmax(0,1fr) 19px; gap:3px; }
+ .compact-auction .compact-feature-card .stat-row > svg { display:none; }
+ .compact-auction .compact-feature-card .power-banner > svg { display:none; }
+ .compact-auction .compact-feature-card .affinity-badge { width:30px; height:30px; left:5px; bottom:5px; }
+ .compact-auction .compact-feature-card .affinity-badge svg { width:22px; height:22px; }
+ .compact-auction .compact-feature-card .art-team-label { font-size:7px; letter-spacing:0; right:6px; }
+ .compact-auction .timer-digits { font-size:26px; }
+ .compact-auction .auction-timer .tracking-wider { font-size:9px; }
+}
